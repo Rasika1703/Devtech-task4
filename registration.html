@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Student Registration Form</h1>
+    <p>Register for Internship Programs</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a> |
+    <a href="admin.html">Admin</a>
+    <a href="registration.html">Registration</a>
+</nav>
+
+<hr>
+
+<main>
+
+<form action="#" method="post" enctype="multipart/form-data">
+
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label>Full Name:</label>
+        <input type="text" name="name"
+               placeholder="Enter your name" required>
+
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password" required>
+
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email"
+               placeholder="Enter email">
+
+        <br><br>
+
+        <label>Age:</label>
+        <input type="number" name="age" min="18" max="60">
+
+        <br><br>
+
+        <label>Mobile:</label>
+        <input type="tel" name="mobile"
+               placeholder="Enter mobile number">
+
+        <br><br>
+
+        <label>LinkedIn URL:</label>
+        <input type="url" name="linkedin">
+
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+
+        <br><br>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Academic Information</legend>
+
+        <label>Qualification:</label>
+
+        <select name="qualification">
+            <option value="">Select Qualification</option>
+
+            <optgroup label="Undergraduate">
+                <option>B.Tech</option>
+                <option>B.E.</option>
+                <option>BCA</option>
+            </optgroup>
+
+            <optgroup label="Diploma">
+                <option>Engineering Diploma</option>
+            </optgroup>
+        </select>
+
+        <br><br>
+
+        <label>College Name:</label>
+        <input type="text" name="college">
+
+        <br><br>
+
+        <label>Skills:</label><br>
+
+        <input type="checkbox" name="skills" value="HTML">
+        HTML
+
+        <input type="checkbox" name="skills" value="Python">
+        Python
+
+        <input type="checkbox" name="skills" value="Java">
+        Java
+
+        <br><br>
+
+        <label>Preferred Learning Mode:</label><br>
+
+        <input type="radio" name="mode" value="Online">
+        Online
+
+        <input type="radio" name="mode" value="Offline">
+        Offline
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Internship Information</legend>
+
+        <label>Select Internship:</label>
+
+        <input list="internships" name="internship">
+
+        <datalist id="internships">
+            <option value="Web Development">
+            <option value="Python Development">
+            <option value="AI and ML">
+            <option value="Data Science">
+        </datalist>
+
+        <br><br>
+
+        <label>Search Course:</label>
+        <input type="search" name="search">
+
+        <br><br>
+
+        <label>Resume Upload:</label>
+        <input type="file" name="resume"
+               accept=".pdf,.doc,.docx">
+
+        <br><br>
+
+        <label>Skill Level:</label>
+        <input type="range" name="skilllevel"
+               min="0" max="100" value="50">
+
+        <br><br>
+
+        <label>Favourite Colour:</label>
+        <input type="color" name="color">
+
+        <br><br>
+
+        <label>About Yourself:</label><br>
+
+        <textarea name="about" rows="5" cols="30"
+                  placeholder="Write about yourself"></textarea>
+
+        <br><br>
+
+        <input type="hidden" name="student_id" value="STU101">
+
+
+    <br>
+
+    <input type="submit" value="register">
+
+    <input type="reset" value="Clear Form">
+
+
+    <br><br>
+
+
+</form>
+
+</main>
+
+<footer>
+    <p>Copyright 2026 Student Internship Portal</p>
+</footer>
+
+</body>
+</html>
+
+    
+</body>
+</html>
